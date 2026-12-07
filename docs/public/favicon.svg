@@ -1,20 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <defs>
-    <linearGradient id="g" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0f766e" />
-      <stop offset="100%" stop-color="#0284c7" />
-    </linearGradient>
-  </defs>
-  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#g)" />
-  <path
-    d="M18 22c0-2.2 1.8-4 4-4h9c3.3 0 6 2.7 6 6v22c0-2.2-1.8-4-4-4H22c-2.2 0-4-1.8-4-4V22Z"
-    fill="#ffffff"
-    fill-opacity="0.92"
-  />
-  <path
-    d="M46 22c0-2.2-1.8-4-4-4h-5v24h5c2.2 0 4-1.8 4-4V22Z"
-    fill="#ffffff"
-    fill-opacity="0.62"
-  />
-  <path d="M23 26h8M23 32h8" stroke="#0f766e" stroke-width="2.6" stroke-linecap="round" />
+  <rect width="64" height="64" rx="12" fill="#101520" />
+  <circle cx="39" cy="25" r="14" fill="#f3ecde" />
+  <polygon points="10,52 44,21 26,48" fill="#d93e2e" />
+  <rect x="14" y="15" width="11" height="11" transform="rotate(16 19.5 20.5)" fill="#f2c670" />
+  <line x1="12" y1="54" x2="54" y2="54" stroke="#f3ecde" stroke-width="1.6" stroke-opacity="0.45" />
 </svg>

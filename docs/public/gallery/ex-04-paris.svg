@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#0d1726" />
+      <stop offset="52%" stop-color="#1b2d47" />
+      <stop offset="85%" stop-color="#3a4c66" />
+      <stop offset="100%" stop-color="#6c6a74" />
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131c2b" />
+      <stop offset="100%" stop-color="#0b1019" />
+    </linearGradient>
+    <radialGradient id="pyrGlow" cx="50%" cy="82%" r="68%">
+      <stop offset="0%" stop-color="#ffe59e" stop-opacity="0.95" />
+      <stop offset="42%" stop-color="#e8aa4a" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#b57428" stop-opacity="0.14" />
+    </radialGradient>
+    <linearGradient id="pyrRef" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2be63" stop-opacity="0.46" />
+      <stop offset="70%" stop-color="#d4933b" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0b1019" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="beacon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff0bc" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#f2c46d" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#f2c46d" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="pyrClip">
+      <polygon points="180,418 395,204 610,418" />
+    </clipPath>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.055" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="960" height="418" fill="url(#sky)" />
+  <rect y="418" width="960" height="182" fill="url(#ground)" />
+
+  <!-- Soft horizon twilight band & minimalist cloud ribbons -->
+  <ellipse cx="480" cy="414" rx="520" ry="62" fill="#d99a5c" opacity="0.14" />
+  <rect x="64" y="138" width="220" height="3" rx="1.5" fill="#e6ecf2" opacity="0.11" />
+  <rect x="520" y="102" width="180" height="2.5" rx="1.2" fill="#e6ecf2" opacity="0.1" />
+
+  <!-- Subtle stars -->
+  <g fill="#f7efdc">
+    <circle cx="132" cy="84" r="1.4" opacity="0.7" />
+    <circle cx="284" cy="58" r="1.1" opacity="0.55" />
+    <circle cx="468" cy="72" r="1.5" opacity="0.65" />
+    <circle cx="624" cy="54" r="1.2" opacity="0.5" />
+    <circle cx="842" cy="96" r="1.6" opacity="0.75" />
+    <circle cx="888" cy="168" r="1.0" opacity="0.45" />
+  </g>
+
+  <!-- Distant Palais du Louvre classical arcade silhouette -->
+  <g fill="#121b2a" opacity="0.86">
+    <rect x="0" y="346" width="220" height="72" />
+    <rect x="570" y="352" width="120" height="66" />
+    <polygon points="0,346 42,318 118,318 148,346" />
+    <rect x="815" y="366" width="145" height="52" />
+  </g>
+  <!-- Warm tiny museum gallery windows -->
+  <g fill="#f2c46d" opacity="0.48">
+    <rect x="26" y="366" width="10" height="20" rx="4" />
+    <rect x="52" y="366" width="10" height="20" rx="4" />
+    <rect x="78" y="366" width="10" height="20" rx="4" />
+    <rect x="104" y="366" width="10" height="20" rx="4" />
+    <rect x="130" y="366" width="10" height="20" rx="4" />
+    <rect x="156" y="366" width="10" height="20" rx="4" />
+    <rect x="614" y="370" width="9" height="18" rx="4" />
+    <rect x="638" y="370" width="9" height="18" rx="4" />
+    <rect x="662" y="370" width="9" height="18" rx="4" />
+  </g>
+
+  <!-- Eiffel Tower in misty blue-hour distance -->
+  <g transform="translate(756, 0)">
+    <circle cx="0" cy="82" r="38" fill="url(#beacon)" />
+    <line x1="0" y1="68" x2="0" y2="112" stroke="#d5dde6" stroke-width="2.2" />
+    <path d="M -5 112 C -8 214 -24 334 -82 418" fill="none" stroke="#c8d3df" stroke-width="2.6" opacity="0.88" />
+    <path d="M 5 112 C 8 214 24 334 82 418" fill="none" stroke="#c8d3df" stroke-width="2.6" opacity="0.88" />
+    <path d="M -2 112 C -4 218 -14 332 -46 418" fill="none" stroke="#c8d3df" stroke-width="1.2" opacity="0.65" />
+    <path d="M 2 112 C 4 218 14 332 46 418" fill="none" stroke="#c8d3df" stroke-width="1.2" opacity="0.65" />
+    <path d="M -48 418 A 48 36 0 0 1 48 418" fill="none" stroke="#c8d3df" stroke-width="2" opacity="0.85" />
+    <rect x="-50" y="346" width="100" height="7" fill="#c8d3df" opacity="0.85" />
+    <rect x="-28" y="270" width="56" height="5.5" fill="#c8d3df" opacity="0.85" />
+    <rect x="-8" y="112" width="16" height="4" fill="#c8d3df" opacity="0.9" />
+    <!-- Lattice lines -->
+    <g stroke="#c8d3df" stroke-width="0.9" opacity="0.5">
+      <line x1="-8" y1="150" x2="9" y2="180" /><line x1="8" y1="150" x2="-9" y2="180" />
+      <line x1="-11" y1="186" x2="13" y2="220" /><line x1="11" y1="186" x2="-13" y2="220" />
+      <line x1="-16" y1="226" x2="20" y2="266" /><line x1="16" y1="226" x2="-20" y2="266" />
+      <line x1="-26" y1="276" x2="36" y2="312" /><line x1="26" y1="276" x2="-36" y2="312" />
+      <line x1="-34" y1="312" x2="46" y2="346" /><line x1="34" y1="312" x2="-46" y2="346" />
+    </g>
+    <!-- Soft golden sparkle dots -->
+    <g fill="#ffe8a8">
+      <circle cx="0" cy="82" r="2.6" />
+      <circle cx="-4" cy="166" r="1.6" /><circle cx="7" cy="212" r="1.4" />
+      <circle cx="-12" cy="298" r="1.7" /><circle cx="18" cy="316" r="1.5" />
+      <circle cx="-36" cy="376" r="1.6" /><circle cx="38" cy="382" r="1.6" />
+    </g>
+  </g>
+
+  <!-- Small companion pyramid -->
+  <polygon points="104,418 148,374 192,418" fill="url(#pyrGlow)" opacity="0.65" />
+  <polygon points="104,418 148,374 192,418" fill="none" stroke="#f4cd78" stroke-width="1" opacity="0.8" />
+
+  <!-- Main Louvre Glass Pyramid -->
+  <polygon points="180,418 395,204 610,418" fill="url(#pyrGlow)" />
+  <polygon points="395,204 492,418 610,418" fill="#0d1522" opacity="0.28" />
+  <g clip-path="url(#pyrClip)" stroke="#ffe5a3" stroke-width="0.95" opacity="0.72">
+    <line x1="150" y1="420" x2="380" y2="190" />
+    <line x1="188" y1="420" x2="418" y2="190" />
+    <line x1="226" y1="420" x2="456" y2="190" />
+    <line x1="264" y1="420" x2="494" y2="190" />
+    <line x1="302" y1="420" x2="532" y2="190" />
+    <line x1="340" y1="420" x2="570" y2="190" />
+    <line x1="378" y1="420" x2="608" y2="190" />
+    <line x1="416" y1="420" x2="646" y2="190" />
+    <line x1="454" y1="420" x2="684" y2="190" />
+    <line x1="492" y1="420" x2="722" y2="190" />
+    <line x1="530" y1="420" x2="760" y2="190" />
+    <line x1="568" y1="420" x2="798" y2="190" />
+
+    <line x1="640" y1="420" x2="410" y2="190" />
+    <line x1="602" y1="420" x2="372" y2="190" />
+    <line x1="564" y1="420" x2="334" y2="190" />
+    <line x1="526" y1="420" x2="296" y2="190" />
+    <line x1="488" y1="420" x2="258" y2="190" />
+    <line x1="450" y1="420" x2="220" y2="190" />
+    <line x1="412" y1="420" x2="182" y2="190" />
+    <line x1="374" y1="420" x2="144" y2="190" />
+    <line x1="336" y1="420" x2="106" y2="190" />
+    <line x1="298" y1="420" x2="68" y2="190" />
+    <line x1="260" y1="420" x2="30" y2="190" />
+    <line x1="395" y1="204" x2="492" y2="418" stroke-width="1.6" opacity="0.9" />
+  </g>
+  <polygon points="180,418 395,204 610,418" fill="none" stroke="#f7d586" stroke-width="2" />
+
+  <!-- Reflecting pool courtyard mirror -->
+  <polygon points="186,420 395,568 604,420" fill="url(#pyrRef)" />
+  <polygon points="710,420 756,574 802,420" fill="#c8d3df" opacity="0.09" />
+  <g stroke="#f5d284" stroke-width="0.9" opacity="0.28">
+    <line x1="224" y1="444" x2="566" y2="444" />
+    <line x1="262" y1="468" x2="528" y2="468" />
+    <line x1="298" y1="494" x2="492" y2="494" />
+    <line x1="338" y1="520" x2="452" y2="520" />
+    <line x1="366" y1="544" x2="424" y2="544" />
+  </g>
+  <line x1="0" y1="418" x2="960" y2="418" stroke="#f0d7a0" stroke-width="1.2" opacity="0.45" />
+
+  <!-- Subtle editorial grain -->
+  <rect width="960" height="600" filter="url(#grain)" pointer-events="none" />
+</svg>

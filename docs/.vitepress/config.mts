@@ -32,7 +32,7 @@ export default defineConfig({
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }],
-    ['meta', { name: 'theme-color', content: '#0f766e' }]
+    ['meta', { name: 'theme-color', content: '#c9382b' }]
   ],
 
   markdown: {
@@ -60,6 +60,7 @@ export default defineConfig({
           { text: '资料索引', link: '/library/resources/' }
         ]
       },
+      { text: '展厅', link: '/gallery/', activeMatch: '^/gallery/' },
       { text: '关于', link: '/about' }
     ],
 

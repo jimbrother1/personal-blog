@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="plaster" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2ecdf" />
+      <stop offset="100%" stop-color="#dcd2be" />
+    </linearGradient>
+    <linearGradient id="gardenGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdfaf2" />
+      <stop offset="55%" stop-color="#e5ebd9" />
+      <stop offset="100%" stop-color="#c6d4bb" />
+    </linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a8815b" />
+      <stop offset="100%" stop-color="#765638" />
+    </linearGradient>
+    <linearGradient id="curtain" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#fffdf8" stop-opacity="0.9" />
+      <stop offset="65%" stop-color="#f4eee0" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#efe6d3" stop-opacity="0.18" />
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.05" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <!-- Aged warm plaster room wall -->
+  <rect width="800" height="432" fill="url(#plaster)" />
+
+  <!-- Arched southern casement window -->
+  <path d="M 188 432 L 188 188 A 192 140 0 0 1 572 188 L 572 432 Z" fill="url(#gardenGlow)" stroke="#9a8368" stroke-width="10" />
+  <!-- Distant humid southern greenery washes outside -->
+  <ellipse cx="290" cy="340" rx="120" ry="70" fill="#7c9874" opacity="0.26" />
+  <ellipse cx="480" cy="316" rx="110" ry="84" fill="#6b8868" opacity="0.22" />
+  <!-- Window mullions -->
+  <line x1="380" y1="48" x2="380" y2="432" stroke="#9a8368" stroke-width="5" />
+  <line x1="188" y1="226" x2="572" y2="226" stroke="#9a8368" stroke-width="4" />
+
+  <!-- Soft dappled subtropical leaf shadows on right plaster wall -->
+  <g fill="#7d7261" opacity="0.14" transform="translate(560, 128) rotate(12)">
+    <ellipse cx="42" cy="60" rx="48" ry="12" transform="rotate(-24 42 60)" />
+    <ellipse cx="96" cy="96" rx="54" ry="13" transform="rotate(14 96 96)" />
+    <ellipse cx="64" cy="148" rx="62" ry="14" transform="rotate(-18 64 148)" />
+    <ellipse cx="122" cy="186" rx="46" ry="11" transform="rotate(22 122 186)" />
+  </g>
+
+  <!-- Sheer ivory linen curtain drifting in breeze -->
+  <path d="M 164 36 C 218 140 282 224 236 336 C 212 392 252 430 278 446 L 154 446 Z" fill="url(#curtain)" />
+  <path d="M 186 36 C 242 150 314 242 262 362 C 248 396 276 426 300 446" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.55" />
+
+  <!-- Wooden writing desk -->
+  <polygon points="0,428 800,428 800,600 0,600" fill="url(#desk)" />
+  <line x1="0" y1="428" x2="800" y2="428" stroke="#c8a882" stroke-width="3" />
+  <!-- Warm sunlight rectangle resting on desk -->
+  <polygon points="240,428 572,428 672,600 310,600" fill="#fff4d2" opacity="0.28" />
+
+  <!-- Clear glass bottle with single subtropical fern/bamboo sprig -->
+  <g transform="translate(274, 344)">
+    <!-- Soft shadow -->
+    <ellipse cx="26" cy="112" rx="38" ry="9" fill="#3f2b17" opacity="0.24" />
+    <!-- Fern stem & leaves -->
+    <path d="M 0 60 Q -6 -10 18 -96 Q 34 -146 66 -184" fill="none" stroke="#456145" stroke-width="2.6" stroke-linecap="round" />
+    <g fill="#547353">
+      <path d="M 8 -46 C -16 -62 -20 -82 2 -74 C 8 -65 9 -56 8 -46 Z" />
+      <path d="M 13 -68 C 36 -74 52 -62 36 -48 C 24 -52 18 -60 13 -68 Z" />
+      <path d="M 21 -96 C -2 -112 -4 -130 16 -122 C 21 -113 22 -105 21 -96 Z" />
+      <path d="M 29 -118 C 52 -124 66 -110 50 -98 C 39 -102 33 -110 29 -118 Z" />
+      <path d="M 42 -146 C 24 -162 28 -178 44 -168 C 46 -160 45 -153 42 -146 Z" />
+      <path d="M 54 -166 C 72 -170 82 -156 68 -148 C 60 -152 56 -159 54 -166 Z" />
+    </g>
+    <!-- Glass vase -->
+    <path d="M -11 0 L 11 0 L 13 26 C 26 38 28 74 22 108 L -22 108 C -28 74 -26 38 -13 26 Z" fill="#e8f1ee" fill-opacity="0.46" stroke="#ffffff" stroke-width="1.4" stroke-opacity="0.78" />
+    <path d="M -20 62 Q 0 68 20 62 L 21 106 L -21 106 Z" fill="#9fbdb2" opacity="0.28" />
+    <path d="M -13 38 C -18 58 -17 82 -14 98" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.58" />
+  </g>
+
+  <!-- Open blank cream literary notebook -->
+  <g transform="translate(466, 488) rotate(-4)">
+    <polygon points="-96,26 98,26 112,34 -106,34" fill="#3a2818" opacity="0.26" />
+    <polygon points="-98,-26 0,-20 98,-26 108,26 0,30 -108,26" fill="#d9ceba" />
+    <polygon points="-94,-30 0,-22 0,24 -102,22" fill="#fbf7ee" stroke="#d5cab4" stroke-width="0.9" />
+    <polygon points="0,-22 94,-30 102,22 0,24" fill="#f3ecdc" stroke="#d5cab4" stroke-width="0.9" />
+    <!-- Subtle ruled pencil lines -->
+    <g stroke="#b8ab94" stroke-width="0.7" opacity="0.55">
+      <line x1="-80" y1="-12" x2="-14" y2="-8" />
+      <line x1="-82" y1="-1" x2="-14" y2="2" />
+      <line x1="-84" y1="10" x2="-36" y2="12" />
+    </g>
+    <!-- Red ribbon bookmark echoing site accent -->
+    <path d="M 0 24 C 4 40 16 48 12 62" fill="none" stroke="#cf382b" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+
+  <!-- Quiet celadon ceramic teacup -->
+  <g transform="translate(612, 474)">
+    <ellipse cx="8" cy="24" rx="28" ry="8" fill="#3a2818" opacity="0.24" />
+    <ellipse cx="0" cy="18" rx="26" ry="7" fill="#d6dfd8" stroke="#a6b5aa" stroke-width="0.9" />
+    <path d="M -17 -6 L 17 -6 C 17 12 10 18 0 18 C -10 18 -17 12 -17 -6 Z" fill="#c9d6cc" stroke="#99ab9d" stroke-width="0.9" />
+    <ellipse cx="0" cy="-6" rx="17" ry="4.8" fill="#8b6b43" opacity="0.72" />
+    <path d="M 16 -2 C 25 -2 25 9 14 10" fill="none" stroke="#b3c3b7" stroke-width="3" />
+  </g>
+
+  <rect width="800" height="600" filter="url(#grain)" pointer-events="none" />
+</svg>

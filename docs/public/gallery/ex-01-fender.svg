@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3ece0" />
+      <stop offset="60%" stop-color="#e5dac7" />
+      <stop offset="100%" stop-color="#cfc1aa" />
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b58d61" />
+      <stop offset="100%" stop-color="#876440" />
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#fff3cf" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#f0c878" stop-opacity="0.16" />
+    </linearGradient>
+    <linearGradient id="redBody" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#eb5948" />
+      <stop offset="50%" stop-color="#cf3629" />
+      <stop offset="100%" stop-color="#982017" />
+    </linearGradient>
+    <linearGradient id="neck" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d8b077" />
+      <stop offset="50%" stop-color="#ecd1a6" />
+      <stop offset="100%" stop-color="#c49a60" />
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.05" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="800" height="456" fill="url(#wall)" />
+  <rect y="456" width="800" height="144" fill="url(#floor)" />
+  <rect y="438" width="800" height="18" fill="#efe7d8" stroke="#c8ba9f" stroke-width="1" />
+
+  <!-- Subtle perspective floorboard lines -->
+  <g stroke="#6c4d2f" stroke-width="1" opacity="0.32">
+    <line x1="0" y1="490" x2="800" y2="490" />
+    <line x1="0" y1="532" x2="800" y2="532" />
+    <line x1="0" y1="578" x2="800" y2="578" />
+    <line x1="160" y1="456" x2="80" y2="600" />
+    <line x1="410" y1="456" x2="395" y2="600" />
+    <line x1="650" y1="456" x2="730" y2="600" />
+  </g>
+
+  <!-- Minimalist white window on left edge -->
+  <rect x="0" y="54" width="128" height="310" fill="#fbf7ef" stroke="#d5c8b2" stroke-width="2" />
+  <rect x="0" y="72" width="108" height="130" fill="#fffaf0" />
+  <rect x="0" y="216" width="108" height="130" fill="#f6efe0" />
+
+  <!-- Iconic late-afternoon Midwest Emo diagonal windowpane light shaft -->
+  <polygon points="108,72 640,260 640,398 108,202" fill="url(#sun)" />
+  <polygon points="108,216 640,404 712,600 176,600 108,346" fill="url(#sun)" opacity="0.82" />
+  <!-- Mullion shadow bar slicing sunlight -->
+  <polygon points="108,202 640,398 640,410 108,216" fill="#9a886f" opacity="0.18" />
+  <polygon points="344,155 362,162 414,600 390,600" fill="#9a886f" opacity="0.14" />
+
+  <!-- Guitar cast shadow on wall & floor -->
+  <g transform="translate(502, 376) rotate(13) scale(1.18)" opacity="0.18" fill="#3b2f22">
+    <rect x="-10" y="-230" width="20" height="190" />
+    <path d="M -11,-42 C -17,-74 -34,-86 -43,-73 C -49,-64 -43,-42 -36,-25 C -44,-8 -54,18 -51,54 C -48,90 -24,108 1,108 C 28,108 53,90 54,52 C 55,20 43,-4 35,-18 C 43,-31 46,-49 38,-56 C 28,-64 16,-51 11,-40 Z" />
+  </g>
+  <ellipse cx="456" cy="494" rx="74" ry="12" fill="#3a2614" opacity="0.34" />
+
+  <!-- Leaning Fiesta Red Fender Stratocaster -->
+  <g transform="translate(460, 366) rotate(11) scale(1.22)">
+    <polygon points="-9,-216 9,-216 14,-36 -14,-36" fill="url(#neck)" stroke="#5c4527" stroke-width="0.6" />
+    <g stroke="#8e7657" stroke-width="0.7">
+      <line x1="-9.4" y1="-198" x2="9.4" y2="-198" />
+      <line x1="-10" y1="-178" x2="10" y2="-178" />
+      <line x1="-10.6" y1="-158" x2="10.6" y2="-158" />
+      <line x1="-11.1" y1="-140" x2="11.1" y2="-140" />
+      <line x1="-11.6" y1="-123" x2="11.6" y2="-123" />
+      <line x1="-12.1" y1="-107" x2="12.1" y2="-107" />
+      <line x1="-12.5" y1="-92" x2="12.5" y2="-92" />
+      <line x1="-12.9" y1="-78" x2="12.9" y2="-78" />
+      <line x1="-13.3" y1="-65" x2="13.3" y2="-65" />
+    </g>
+    <g fill="#2c2116" opacity="0.72">
+      <circle cx="0" cy="-188" r="1.5" /><circle cx="0" cy="-168" r="1.5" />
+      <circle cx="0" cy="-149" r="1.5" /><circle cx="0" cy="-131.5" r="1.5" />
+      <circle cx="-3.6" cy="-115" r="1.4" /><circle cx="3.6" cy="-115" r="1.4" />
+    </g>
+    <rect x="-9.2" y="-218" width="18.4" height="3" fill="#faf4e8" />
+    <path d="M -9,-218 L -11,-244 C -15,-257 -18,-274 -8,-282 C 2,-289 15,-279 12,-266 C 9,-256 6,-244 9,-218 Z" fill="url(#neck)" stroke="#5c4527" stroke-width="0.7" />
+    <g fill="#dce1e6" stroke="#485058" stroke-width="0.5">
+      <rect x="-18" y="-228" width="6.5" height="3.2" rx="1" />
+      <rect x="-19.5" y="-237" width="6.5" height="3.2" rx="1" />
+      <rect x="-21" y="-246" width="6.5" height="3.2" rx="1" />
+      <rect x="-21.5" y="-255" width="6.5" height="3.2" rx="1" />
+      <rect x="-20.5" y="-264" width="6.5" height="3.2" rx="1" />
+      <rect x="-18" y="-273" width="6.5" height="3.2" rx="1" />
+    </g>
+    <path d="M -11,-42 C -17,-74 -34,-86 -43,-73 C -49,-64 -43,-42 -36,-25 C -44,-8 -54,18 -51,54 C -48,90 -24,108 1,108 C 28,108 53,90 54,52 C 55,20 43,-4 35,-18 C 43,-31 46,-49 38,-56 C 28,-64 16,-51 11,-40 Z" fill="url(#redBody)" stroke="#7c1a12" stroke-width="1" />
+    <path d="M -39,-68 C -41,-56 -35,-36 -29,-22 C -38,-4 -45,22 -42,54 C -40,74 -29,88 -15,96" fill="none" stroke="#ffaaa0" stroke-width="2.2" stroke-linecap="round" opacity="0.38" />
+    <path d="M -12,-38 C -19,-54 -30,-60 -33,-52 C -36,-42 -26,-26 -24,-10 C -22,8 -27,26 -17,39 C -8,49 2,42 12,48 C 23,55 34,68 41,54 C 46,42 40,18 30,2 C 25,-6 24,-18 28,-29 C 31,-37 28,-43 22,-40 C 17,-37 14,-32 12,-38 Z" fill="#f7f1e4" stroke="#d1c7b3" stroke-width="0.9" />
+    <rect x="-15" y="-22" width="30" height="7.5" rx="3.5" fill="#fffaf0" stroke="#c8bfa9" stroke-width="0.7" />
+    <rect x="-15.5" y="2" width="31" height="7.5" rx="3.5" fill="#fffaf0" stroke="#c8bfa9" stroke-width="0.7" />
+    <g transform="translate(0, 27) rotate(-10)">
+      <rect x="-16" y="-3.8" width="32" height="7.6" rx="3.5" fill="#fffaf0" stroke="#c8bfa9" stroke-width="0.7" />
+    </g>
+    <rect x="-19" y="47" width="38" height="16" rx="2" fill="#d9dee3" stroke="#6c757d" stroke-width="0.8" />
+    <path d="M 14 58 L 28 79 L 25 84" fill="none" stroke="#e2e6ea" stroke-width="2" stroke-linecap="round" />
+    <circle cx="23" cy="24" r="4.1" fill="#faf4e8" stroke="#b9b09c" stroke-width="0.8" />
+    <circle cx="27" cy="36" r="4.1" fill="#faf4e8" stroke="#b9b09c" stroke-width="0.8" />
+    <circle cx="31" cy="48" r="4.1" fill="#faf4e8" stroke="#b9b09c" stroke-width="0.8" />
+    <g stroke="#f6f2ea" opacity="0.78">
+      <line x1="-6" y1="-218" x2="-11" y2="53" stroke-width="0.95" />
+      <line x1="-3.6" y1="-218" x2="-6.6" y2="53" stroke-width="0.82" />
+      <line x1="-1.2" y1="-218" x2="-2.2" y2="53" stroke-width="0.72" />
+      <line x1="1.2" y1="-218" x2="2.2" y2="53" stroke-width="0.62" />
+      <line x1="3.6" y1="-218" x2="6.6" y2="53" stroke-width="0.52" />
+      <line x1="6" y1="-218" x2="11" y2="53" stroke-width="0.45" />
+    </g>
+  </g>
+
+  <!-- Minimalist coiled guitar cable & small vintage amp edge -->
+  <path d="M 465 496 Q 535 538 610 512 Q 668 492 642 468 Q 618 448 594 474" fill="none" stroke="#23201d" stroke-width="3.2" stroke-linecap="round" opacity="0.78" />
+  <rect x="646" y="346" width="118" height="122" rx="4" fill="#23211e" />
+  <rect x="656" y="370" width="98" height="86" fill="#d9cfb9" opacity="0.85" />
+  <g stroke="#8e836e" stroke-width="0.9" opacity="0.5">
+    <line x1="656" y1="384" x2="754" y2="384" /><line x1="656" y1="398" x2="754" y2="398" />
+    <line x1="656" y1="412" x2="754" y2="412" /><line x1="656" y1="426" x2="754" y2="426" />
+    <line x1="656" y1="440" x2="754" y2="440" />
+  </g>
+  <rect x="656" y="354" width="98" height="10" fill="#b8b0a0" opacity="0.5" />
+
+  <rect width="800" height="600" filter="url(#grain)" pointer-events="none" />
+</svg>

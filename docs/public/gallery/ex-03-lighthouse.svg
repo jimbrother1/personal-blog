@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="twilight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1220" />
+      <stop offset="56%" stop-color="#17273e" />
+      <stop offset="88%" stop-color="#2c425c" />
+      <stop offset="100%" stop-color="#4e6174" />
+    </linearGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#142235" />
+      <stop offset="55%" stop-color="#0e1928" />
+      <stop offset="100%" stop-color="#080e17" />
+    </linearGradient>
+    <linearGradient id="beamR" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#fff0bc" stop-opacity="0.72" />
+      <stop offset="35%" stop-color="#f4c86e" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#f4c86e" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="beamL" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#fff0bc" stop-opacity="0.46" />
+      <stop offset="48%" stop-color="#f4c86e" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#f4c86e" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff7da" stop-opacity="1" />
+      <stop offset="32%" stop-color="#f5ca6d" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#f5ca6d" stop-opacity="0" />
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.065" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="800" height="404" fill="url(#twilight)" />
+  <rect y="404" width="800" height="196" fill="url(#ocean)" />
+
+  <!-- Quiet Hebrides evening mist layers -->
+  <ellipse cx="400" cy="404" rx="460" ry="38" fill="#8fa7be" opacity="0.14" />
+  <rect x="0" y="376" width="800" height="28" fill="#a8bed1" opacity="0.08" />
+
+  <!-- Crescent moon & quiet stars -->
+  <circle cx="642" cy="108" r="24" fill="#f3ebd8" opacity="0.9" />
+  <circle cx="652" cy="101" r="22" fill="#101a2c" />
+  <g fill="#f3ebd8">
+    <circle cx="118" cy="74" r="1.4" opacity="0.65" />
+    <circle cx="242" cy="52" r="1.1" opacity="0.5" />
+    <circle cx="388" cy="88" r="1.5" opacity="0.6" />
+    <circle cx="516" cy="62" r="1.2" opacity="0.55" />
+    <circle cx="724" cy="154" r="1.3" opacity="0.5" />
+  </g>
+
+  <!-- Sweeping amber lighthouse beams ("the long steady stroke, the last of the three") -->
+  <g transform="translate(274, 212) rotate(-5)">
+    <polygon points="0,-8 580,-118 580,82 0,8" fill="url(#beamR)" />
+    <polygon points="0,-6 -340,-68 -340,48 0,6" fill="url(#beamL)" />
+  </g>
+  <circle cx="274" cy="212" r="64" fill="url(#halo)" />
+
+  <!-- Dark distant island headland -->
+  <path d="M 0 404 Q 68 386 140 398 L 176 404 Z" fill="#0d1724" opacity="0.72" />
+
+  <!-- Rocky reef outcrop -->
+  <polygon points="158,406 208,370 274,358 342,374 396,406" fill="#0a1019" />
+  <polygon points="208,370 274,358 304,406 184,406" fill="#182538" opacity="0.65" />
+
+  <!-- Solitary white coastal lighthouse -->
+  <polygon points="248,368 259,232 289,232 300,368" fill="#f2ead9" />
+  <polygon points="274,232 289,232 300,368 274,368" fill="#cfc3ad" />
+  <!-- Crimson warning band -->
+  <polygon points="254.5,286 293.5,286 296.5,318 251.5,318" fill="#cf382b" />
+  <polygon points="274,286 293.5,286 296.5,318 274,318" fill="#9f261c" opacity="0.55" />
+  <!-- Tiny windows -->
+  <rect x="271" y="254" width="6" height="12" rx="2" fill="#162234" />
+  <rect x="271" y="334" width="6" height="12" rx="2" fill="#162234" />
+  <!-- Small keeper cottage silhouette -->
+  <rect x="294" y="346" width="34" height="22" fill="#dfd5c2" />
+  <polygon points="290,346 311,334 332,346" fill="#1b2636" />
+  <rect x="307" y="354" width="6" height="7" fill="#f7d37e" />
+
+  <!-- Gallery deck & lantern room -->
+  <rect x="250" y="226" width="48" height="6" fill="#162233" />
+  <rect x="261" y="200" width="26" height="26" fill="#fff5cf" />
+  <line x1="270" y1="200" x2="270" y2="226" stroke="#162233" stroke-width="1.3" />
+  <line x1="278" y1="200" x2="278" y2="226" stroke="#162233" stroke-width="1.3" />
+  <path d="M 257 200 Q 274 179 291 200 Z" fill="#1a2638" />
+  <line x1="274" y1="179" x2="274" y2="165" stroke="#f5ca6d" stroke-width="2" />
+
+  <!-- Rippling sea waves & amber light trail -->
+  <g stroke="#f5cc74" stroke-linecap="round">
+    <line x1="236" y1="422" x2="314" y2="422" stroke-width="2.6" opacity="0.72" />
+    <line x1="216" y1="440" x2="338" y2="440" stroke-width="2.2" opacity="0.55" />
+    <line x1="242" y1="460" x2="318" y2="460" stroke-width="1.9" opacity="0.44" />
+    <line x1="204" y1="482" x2="356" y2="482" stroke-width="1.6" opacity="0.32" />
+    <line x1="232" y1="506" x2="332" y2="506" stroke-width="1.4" opacity="0.25" />
+    <line x1="252" y1="534" x2="306" y2="534" stroke-width="1.2" opacity="0.18" />
+    <line x1="218" y1="564" x2="340" y2="564" stroke-width="1" opacity="0.12" />
+  </g>
+  <g stroke="#7d98b3" stroke-width="1" opacity="0.22" stroke-linecap="round">
+    <line x1="42" y1="432" x2="148" y2="432" />
+    <line x1="468" y1="448" x2="640" y2="448" />
+    <line x1="560" y1="486" x2="742" y2="486" />
+    <line x1="68" y1="518" x2="176" y2="518" />
+    <line x1="428" y1="544" x2="584" y2="544" />
+  </g>
+  <line x1="0" y1="404" x2="800" y2="404" stroke="#a6bdd2" stroke-width="1" opacity="0.3" />
+
+  <rect width="800" height="600" filter="url(#grain)" pointer-events="none" />
+</svg>
