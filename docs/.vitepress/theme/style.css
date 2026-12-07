@@ -1,0 +1,254 @@
+:root {
+  --vp-c-brand-1: #0f766e;
+  --vp-c-brand-2: #0d9488;
+  --vp-c-brand-3: #115e59;
+  --vp-c-brand-soft: rgba(15, 118, 110, 0.12);
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #0f766e 20%, #0284c7 85%);
+  --vp-home-hero-image-background-image: radial-gradient(
+    circle at center,
+    rgba(15, 118, 110, 0.18),
+    rgba(2, 132, 199, 0.08) 55%,
+    transparent 75%
+  );
+  --vp-home-hero-image-filter: blur(44px);
+}
+
+.dark {
+  --vp-c-brand-1: #2dd4bf;
+  --vp-c-brand-2: #5eead4;
+  --vp-c-brand-3: #14b8a6;
+  --vp-c-brand-soft: rgba(45, 212, 191, 0.14);
+
+  --vp-home-hero-name-background: linear-gradient(120deg, #2dd4bf 20%, #38bdf8 85%);
+}
+
+/* 随笔列表 & 标签筛选 */
+.dg-essay-list {
+  margin-top: 1.5rem;
+}
+
+.dg-tag-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.dg-tag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.78rem;
+  border-radius: 999px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-size: 0.85rem;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, background-color 0.2s;
+}
+
+.dg-tag-pill:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+
+.dg-tag-pill.is-active {
+  border-color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+}
+
+.dg-tag-count {
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
+
+.dg-year-group {
+  margin-bottom: 2rem;
+}
+
+.vp-doc .dg-year-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin: 0 0 0.9rem;
+  padding-bottom: 0.4rem;
+  border-top: none;
+  border-bottom: 1px solid var(--vp-c-divider);
+  font-size: 1.25rem;
+}
+
+.dg-year-total {
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--vp-c-text-3);
+}
+
+.dg-cards {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.vp-doc a.dg-card {
+  display: block;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s, transform 0.18s, background-color 0.2s;
+}
+
+.vp-doc a.dg-card:hover {
+  border-color: var(--vp-c-brand-1);
+  background: var(--vp-c-bg-elv);
+  transform: translateY(-1px);
+}
+
+.dg-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem 1rem;
+}
+
+.vp-doc .dg-card-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+  line-height: 1.45;
+}
+
+.vp-doc a.dg-card:hover .dg-card-title {
+  color: var(--vp-c-brand-1);
+}
+
+.dg-card-meta {
+  font-size: 0.82rem;
+  color: var(--vp-c-text-3);
+  white-space: nowrap;
+}
+
+.vp-doc .dg-card-summary {
+  margin: 0.45rem 0 0;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--vp-c-text-2);
+}
+
+.dg-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.65rem;
+}
+
+.dg-mini-tag {
+  display: inline-block;
+  padding: 0.12rem 0.52rem;
+  border-radius: 6px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.dg-empty {
+  padding: 1.5rem;
+  border: 1px dashed var(--vp-c-divider);
+  border-radius: 12px;
+  color: var(--vp-c-text-2);
+  text-align: center;
+}
+
+/* 文章页顶部元信息 */
+.dg-doc-meta {
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.dg-back-link {
+  display: inline-block;
+  margin-bottom: 0.45rem;
+  font-size: 0.86rem;
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+.dg-back-link:hover {
+  text-decoration: underline;
+}
+
+.dg-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.85rem;
+  font-size: 0.85rem;
+  color: var(--vp-c-text-2);
+}
+
+/* 评论区容器 */
+.dg-comments {
+  margin-top: 3rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+.dg-comment-placeholder {
+  padding: 1.15rem 1.3rem;
+  border: 1px dashed var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.dg-comment-placeholder-title {
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+
+.dg-comment-placeholder p {
+  margin: 0.25rem 0;
+}
+
+.dg-comment-placeholder a {
+  color: var(--vp-c-brand-1);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.dg-comment-placeholder a:hover {
+  text-decoration: underline;
+}
+
+.dg-comment-placeholder code {
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  background: var(--vp-c-default-soft);
+  font-size: 0.84em;
+}
+
+.dg-muted {
+  color: var(--vp-c-text-3);
+  font-size: 0.84rem;
+}
+
+/* MathJax SVG 响应式 */
+mjx-container {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
