@@ -47,9 +47,9 @@ export const siteConfig = {
   giscus: {
     enabled: true,
     repo: 'jimbrother1/personal-blog',
-    repoId: 'YOUR_REPO_ID',
+    repoId: 'R_kgDOWKMDkg',
     category: 'Announcements',
-    categoryId: 'YOUR_CATEGORY_ID',
+    categoryId: 'DIC_kwDOWKMDks4DM43k',
     mapping: 'specific',
     strict: '0',
     reactionsEnabled: '1',
